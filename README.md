@@ -93,7 +93,7 @@ AI-powered code review for your LeetCode workflow. Click Analyze and get instant
 ### Legal Assist
 [![Live](https://img.shields.io/badge/Live-FFA116?style=for-the-badge&logo=google-chrome&logoColor=white)](https://legal-assist-neon.vercel.app/)
 
-**FastAPI · Vertex AI (Gemini) · Pinecone · Google Cloud**
+**FastAPI · Gemini · MongoDB · Redis · PII**
 
 A privacy-preserving AI platform for automated legal document analysis — clause extraction, risk scoring, and interactive Q&A with zero-retention architecture.
 
